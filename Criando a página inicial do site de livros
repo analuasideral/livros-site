@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Site de Livros</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            text-align: center;
+        }
+        h1 {
+            margin: 0;
+        }
+        section {
+            margin: 20px;
+        }
+        .book {
+            background-color: #fff;
+            padding: 20px;
+            margin: 10px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .book img {
+            max-width: 100px;
+            margin-right: 20px;
+        }
+        .book h2 {
+            margin: 0;
+        }
+        .book p {
+            margin: 10px 0 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Meu Site de Livros</h1>
+        <p>Encontre recomendações de livros incríveis!</p>
+    </header>
+
+    <section>
+        <div class="book">
+            <h2>O Senhor dos Anéis</h2>
+            <div style="display: flex; align-items: center;">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/The_Lord_of_the_Rings_cover.jpg/800px-The_Lord_of_the_Rings_cover.jpg" alt="O Senhor dos Anéis">
+                <p><strong>Autor:</strong> J.R.R. Tolkien</p>
+                <p><strong>Gênero:</strong> Fantasia</p>
+                <p><strong>Sinopse:</strong> Um hobbit chamado Frodo embarca em uma jornada épica para destruir um anel mágico e salvar a Terra-média.</p>
+            </div>
+        </div>
+
+        <div class="book">
+            <h2>1984</h2>
+            <div style="display: flex; align-items: center;">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/1984first.jpg/800px-1984first.jpg" alt="1984">
+                <p><strong>Autor:</strong> George Orwell</p>
+                <p><strong>Gênero:</strong> Distopia</p>
+                <p><strong>Sinopse:</strong> Em um mundo totalitário, Winston Smith luta contra o controle mental e a vigilância constante do Grande Irmão.</p>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
